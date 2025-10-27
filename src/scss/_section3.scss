@@ -1,0 +1,110 @@
+.section3 {
+  @apply flex flex-col-reverse lg:flex-row gap-4 lg:gap-8;
+  &_left {
+    @apply w-full lg:w-[389px] flex flex-col gap-4 lg:gap-6;
+
+    &_item {
+      @apply flex flex-col gap-2 pb-4 lg:pb-6 border-b border-base-40;
+      &:nth-child(n + 3) {
+        @apply hidden lg:flex;
+      }
+
+      &__published {
+        @apply hidden lg:block text-base-60 text-sm leading-[160%];
+        span {
+          @apply text-base-80;
+        }
+      }
+      &__title {
+        @apply text-xl leading-[110%] lg:leading-[120%] font-bold text-base-100;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      &__description {
+        @apply text-sm leading-[150%] text-base-80;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  &_divider {
+    @apply w-px bg-base-40 self-stretch hidden lg:block;
+  }
+
+  &_right {
+    @apply flex flex-col gap-7 flex-1 justify-between;
+    &_top {
+      @apply flex flex-col gap-2 lg:gap-4 pb-4 border-b border-base-40;
+      img {
+        @apply rounded-lg object-cover aspect-[2.16];
+      }
+      &_info {
+        @apply flex justify-between items-center text-sm text-base-60;
+        &__published {
+          @apply flex gap-2;
+          &_1,
+          &_2 {
+            @apply flex gap-1;
+            span {
+              @apply text-base-80;
+            }
+          }
+        }
+
+        &__category {
+          @apply text-xs uppercase leading-[170%] font-bold lg:font-semibold;
+        }
+      }
+      &__title {
+        @apply lg:pt-2 text-xl lg:text-[44px] font-bold leading-[110%] text-base-100;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      &__description {
+        @apply text-base-60 leading-[150%] text-sm lg:text-lg;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+    &_bottom {
+      @apply self-end flex flex-col lg:flex-row gap-4 lg:gap-10 justify-between items-center border-0 lg:border-b border-base-40 lg:pb-12;
+      &_item {
+        @apply flex gap-2 border-b border-base-40 lg:border-0  pb-4 lg:pb-0;
+        img {
+          @apply aspect-square lg:aspect-[13/10] object-cover h-[108px];
+        }
+      }
+      &_info {
+        @apply flex flex-col gap-2;
+        &__published {
+          @apply text-xs lg:text-sm text-base-60 leading-[160%];
+          span {
+            @apply text-base-80;
+          }
+        }
+        &__title {
+          @apply text-xl leading-[120%] font-bold text-base-100;
+
+          display: -webkit-box;
+          -webkit-line-clamp: 3;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind + SCSS</title>
+    <link rel="stylesheet" href="./dist/output.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header">
+        <div class="header_menu">
+          <img src="./src/images/menu.svg" alt="" />
+        </div>
+        <div class="header_title">
+          <div class="header_title__1">.AINEWS.</div>
+          <div class="header_title__2">глобальная медиагруппа с Казахстана</div>
+        </div>
+        <div class="header_button">Подписаться</div>
+      </div>
+      <div class="container nav">
+        <div class="nav_links">
+          <div class="nav_links__link nav_links__link__active">Главная</div>
+          <div class="nav_links__link">Популярное</div>
+          <div class="nav_links__link">Свежие</div>
+          <div class="nav_links__link">Технологии</div>
+          <div class="nav_links__link">Люди</div>
+          <div class="nav_links__link">Видео</div>
+        </div>
+        <div class="nav_search">
+          <img src="./src/images/search.svg" alt="" />
+          <input placeholder="Поиск" />
+        </div>
+      </div>
+    </header>
+
+    <section class="section1 container">
+      <div class="block1">
+        <div class="block1_top">
+          <div class="carousel">
+            <div class="carousel_header">
+              <div class="carousel_header__published">
+                <div class="carousel_header__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="carousel_header__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <div>4 мин</div>
+                </div>
+              </div>
+              <div class="carousel_header__category">технологии</div>
+            </div>
+            <div class="carousel_title">
+              Самые забавные конспирологические теории
+            </div>
+            <div class="carousel_description">
+              Конспирология (или теория заговора) изначально подразумевает под
+              собой заговоры больших групп, в которые входят могущественные
+              люди, способные влиять на события мирового масштаба. Сейчас
+              понятие «конспирология» включает в себя и другие способы объяснять
+            </div>
+            <div class="carousel_controls">
+              <div class="carousel_controls__pagination">
+                <span
+                  class="carousel_controls__pagination__item carousel_controls__pagination__item__active"
+                ></span>
+                <span class="carousel_controls__pagination__item"></span>
+                <span class="carousel_controls__pagination__item"></span>
+                <span class="carousel_controls__pagination__item"></span>
+              </div>
+              <div class="carousel_controls_np">
+                <img src="./src/images/prev.svg" alt="" />
+                <img src="./src/images/Next.svg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="block1_bottom">
+          <div class="block1_bottom__item">
+            <div class="block1_bottom__item__title">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Exercitationem, nulla!
+            </div>
+            <div class="block1_bottom__item__description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Voluptates sequi, odit maiores, exercitationem eum, itaque
+              perferendis quaerat dolor adipisci perspiciatis asperiores aliquam
+              doloribus nulla expedita ipsam nam sapiente ipsum error?
+            </div>
+          </div>
+
+          <div class="block1_bottom__divider"></div>
+          <div class="block1_bottom__item">
+            <div class="block1_bottom__item__title">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Exercitationem, nulla!
+            </div>
+            <div class="block1_bottom__item__description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Voluptates sequi, odit maiores, exercitationem eum, itaque
+              perferendis quaerat dolor adipisci perspiciatis asperiores aliquam
+              doloribus nulla expedita ipsam nam sapiente ipsum error?
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="block2">
+        <div class="block2_item">
+          <div class="block2_item__img">
+            <div class="block2_item__img__category">популярное</div>
+          </div>
+          <div class="block2_item__title">Lorem ipsum dolor sit.</div>
+          <div class="block2_item__description">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat
+            voluptatum iusto minus nemo molestiae modi!
+          </div>
+          <div class="block2_item__time">
+            Опубликовано: <span>Сегодня</span>
+          </div>
+        </div>
+        <!-- <div class="block2_divider"></div> -->
+        <div class="block2_item">
+          <div class="block2_item__img">
+            <div class="block2_item__img__category">популярное</div>
+          </div>
+          <div class="block2_item__title">Lorem ipsum dolor sit.</div>
+          <div class="block2_item__description">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Placeat
+            voluptatum iusto minus nemo molestiae modi!
+          </div>
+          <div class="block2_item__time">
+            Опубликовано: <span>Сегодня</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section2 container">
+      <div class="section2_first">
+        <div>Выберите интересующие темы</div>
+        <button>Подписаться</button>
+      </div>
+      <div class="section2_second">
+        <div class="section2_second__item section2_second__item__active">
+          <img src="./src/images/minus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+        <div class="section2_second__item">
+          <img src="./src/images/plus.svg" alt="" />Астана
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section_title">
+        <div class="line"></div>
+        <div class="section_title_title">Популярное</div>
+        <div class="line"></div>
+      </div>
+      <div class="section3 container">
+        <div class="section3_left">
+          <div class="section3_left_item">
+            <div class="section3_left_item__published">
+              Опубликовано: <span>Сегодня</span>
+            </div>
+            <div class="section3_left_item__title">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam
+              maiores nisi aspernatur, fugiat qui molestiae!
+            </div>
+            <div class="section3_left_item__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
+              officiis, aut dicta odio pariatur aliquam atque similique
+              doloribus delectus sunt dolore reiciendis ipsum, praesentium
+              soluta voluptatibus quisquam nemo maiores nostrum iure rerum minus
+              deleniti, tenetur ipsam? Consequatur excepturi ipsa dolores?
+            </div>
+          </div>
+          <div class="section3_left_item">
+            <div class="section3_left_item__published">
+              Опубликовано: <span>Сегодня</span>
+            </div>
+            <div class="section3_left_item__title">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam
+              maiores nisi aspernatur, fugiat qui molestiae!
+            </div>
+            <div class="section3_left_item__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
+              officiis, aut dicta odio pariatur aliquam atque similique
+              doloribus delectus sunt dolore reiciendis ipsum, praesentium
+              soluta voluptatibus quisquam nemo maiores nostrum iure rerum minus
+              deleniti, tenetur ipsam? Consequatur excepturi ipsa dolores?
+            </div>
+          </div>
+          <div class="section3_left_item">
+            <div class="section3_left_item__published">
+              Опубликовано: <span>Сегодня</span>
+            </div>
+            <div class="section3_left_item__title">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam
+              maiores nisi aspernatur, fugiat qui molestiae!
+            </div>
+            <div class="section3_left_item__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
+              officiis, aut dicta odio pariatur aliquam atque similique
+              doloribus delectus sunt dolore reiciendis ipsum, praesentium
+              soluta voluptatibus quisquam nemo maiores nostrum iure rerum minus
+              deleniti, tenetur ipsam? Consequatur excepturi ipsa dolores?
+            </div>
+          </div>
+          <div class="section3_left_item">
+            <div class="section3_left_item__published">
+              Опубликовано: <span>Сегодня</span>
+            </div>
+            <div class="section3_left_item__title">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magnam
+              maiores nisi aspernatur, fugiat qui molestiae!
+            </div>
+            <div class="section3_left_item__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque
+              officiis, aut dicta odio pariatur aliquam atque similique
+              doloribus delectus sunt dolore reiciendis ipsum, praesentium
+              soluta voluptatibus quisquam nemo maiores nostrum iure rerum minus
+              deleniti, tenetur ipsam? Consequatur excepturi ipsa dolores?
+            </div>
+          </div>
+        </div>
+        <div class="section3_divider"></div>
+        <div class="section3_right">
+          <div class="section3_right_top">
+            <img src="./src/images/section3_img1.png" alt="" />
+            <div class="section3_right_top_info">
+              <div class="section3_right_top_info__published">
+                <div class="section3_right_top_info__published_1">
+                  Опубликовано: <span>Сегодня</span>
+                </div>
+                <div class="section3_right_top_info__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <span>4 мин</span>
+                </div>
+              </div>
+              <div class="section3_right_top_info__category">Люди</div>
+            </div>
+            <div class="section3_right_top__title">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate
+              laboriosam ratione quam. Quaerat repudiandae numquam pariatur nam
+              excepturi enim atque.
+            </div>
+            <div class="section3_right_top__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae
+              doloremque tenetur in eaque nulla soluta esse quod deleniti
+              repellat iusto ab minus saepe iste doloribus culpa dicta, suscipit
+              cupiditate. Animi officia quibusdam, modi id fugit ea nemo cum
+              assumenda ducimus.
+            </div>
+          </div>
+          <div class="section3_right_bottom">
+            <div class="section3_right_bottom_item">
+              <img src="./src/images/section3_img1.png" alt="" />
+              <div class="section3_right_bottom_info">
+                <div class="section3_right_bottom_info__published">
+                  Опубликовано: <span>Сегодня</span>
+                </div>
+                <div class="section3_right_bottom_info__title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta
+                  ipsum cupiditate neque numquam sequi doloremque velit deserunt
+                  aut. Suscipit, dolor.
+                </div>
+              </div>
+            </div>
+            <div class="section3_right_bottom_item">
+              <img src="./src/images/section3_img1.png" alt="" />
+              <div class="section3_right_bottom_info">
+                <div class="section3_right_bottom_info__published">
+                  Опубликовано: <span>Сегодня</span>
+                </div>
+                <div class="section3_right_bottom_info__title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta
+                  ipsum cupiditate neque numquam sequi doloremque velit deserunt
+                  aut. Suscipit, dolor.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section_title">
+        <div class="line"></div>
+        <div class="section_title_title">Свежие новости</div>
+        <div class="line"></div>
+      </div>
+      <div class="section4 container">
+        <div class="section4_left">
+          <div class="section4_left_item">
+            <img src="./src/images/section3_img1.png" alt="" />
+            <div class="section4_left_item_body">
+              <div class="section4_left_item_body__published">
+                <div class="section4_left_item_body__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section4_left_item_body__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <span>4 мин</span>
+                </div>
+              </div>
+              <div class="section4_left_item_body__title">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Adipisci eaque autem corrupti maxime incidunt minus enim atque
+                at odit voluptates.
+              </div>
+              <div class="section4_left_item_body__description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis
+                officia iste eum eos ratione iure voluptatem modi dolore
+                tenetur, eveniet voluptas aliquam corrupti voluptates,
+                temporibus itaque enim fugiat? Eum perferendis tempora
+                architecto, quae molestiae vel molestias cumque velit suscipit
+                possimus.
+              </div>
+            </div>
+          </div>
+          <div class="section4_left_item">
+            <img src="./src/images/section3_img1.png" alt="" />
+            <div class="section4_left_item_body">
+              <div class="section4_left_item_body__published">
+                <div class="section4_left_item_body__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section4_left_item_body__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <span>4 мин</span>
+                </div>
+              </div>
+              <div class="section4_left_item_body__title">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Adipisci eaque autem corrupti maxime incidunt minus enim atque
+                at odit voluptates.
+              </div>
+              <div class="section4_left_item_body__description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis
+                officia iste eum eos ratione iure voluptatem modi dolore
+                tenetur, eveniet voluptas aliquam corrupti voluptates,
+                temporibus itaque enim fugiat? Eum perferendis tempora
+                architecto, quae molestiae vel molestias cumque velit suscipit
+                possimus.
+              </div>
+            </div>
+          </div>
+          <div class="section4_left_item">
+            <img src="./src/images/section3_img1.png" alt="" />
+            <div class="section4_left_item_body">
+              <div class="section4_left_item_body__published">
+                <div class="section4_left_item_body__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section4_left_item_body__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <span>4 мин</span>
+                </div>
+              </div>
+              <div class="section4_left_item_body__title">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Adipisci eaque autem corrupti maxime incidunt minus enim atque
+                at odit voluptates.
+              </div>
+              <div class="section4_left_item_body__description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis
+                officia iste eum eos ratione iure voluptatem modi dolore
+                tenetur, eveniet voluptas aliquam corrupti voluptates,
+                temporibus itaque enim fugiat? Eum perferendis tempora
+                architecto, quae molestiae vel molestias cumque velit suscipit
+                possimus.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section4_divider"></div>
+        <div class="section4_right">
+          <div class="section4_right_carousel">
+            <div class="section4_right_carousel__title">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto
+              quisquam atque iste quidem consectetur officia magni aliquid ipsum
+              harum libero?
+            </div>
+            <div class="section4_right_carousel__name">Lorem, ipsum.</div>
+            <div class="section4_right_carousel_pagination">
+              <div class="section4_right_carousel_pagination__items">
+                <div class="active"></div>
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+              <div class="section4_right_carousel_pagination__controls">
+                <img src="./src/images/prev.svg" alt="" />
+                <img src="./src/images/Next.svg" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="section4_right_bottom">
+            <div class="section4_right_bottom_item">
+              <img src="./src/images/section3_img1.png" alt="" />
+              <div class="section4_right_bottom_item_body">
+                <div class="section4_right_bottom_item_body_published">
+                  Опубликовано: <span>Сегодня</span>
+                </div>
+                <div class="section4_right_bottom_item_body__title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Cumque suscipit aliquam vitae sapiente nostrum aspernatur
+                  minus pariatur commodi aut ipsa.
+                </div>
+              </div>
+            </div>
+            <div class="section4_right_bottom_item">
+              <img src="./src/images/section3_img1.png" alt="" />
+              <div class="section4_right_bottom_item_body">
+                <div class="section4_right_bottom_item_body_published">
+                  Опубликовано: <span>Сегодня</span>
+                </div>
+                <div class="section4_right_bottom_item_body__title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Cumque suscipit aliquam vitae sapiente nostrum aspernatur
+                  minus pariatur commodi aut ipsa.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="section_title">
+        <div class="line"></div>
+        <div class="section_title_title">Видео</div>
+        <div class="line"></div>
+      </div>
+      <div class="section5 container">
+        <div class="section5_video">
+          <div class="section5_video_icon">
+            <img src="./src/images/playBtn.svg" alt="" />
+          </div>
+          <div class="section5_video_body">
+            <div class="section5_video_body_header">
+              <div class="published">
+                <div class="published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <span>4 мин</span>
+                </div>
+              </div>
+              <div class="category">cat</div>
+            </div>
+            <div class="section5_video_body__title">
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reiciendis odio recusandae praesentium expedita asperiores
+              dolores, fuga sunt ad deserunt quidem!
+            </div>
+          </div>
+        </div>
+        <div class="section5_list">
+          <div class="section5_list_left">
+            <div class="img">
+              <img src="./src/images/section1_img1.png" alt="" />
+              <img class="play" src="./src/images/playBtn.svg" alt="" />
+            </div>
+
+            <div class="published">
+              <div class="published_1">
+                Опубликовано:
+                <span>Вчера</span>
+              </div>
+              <div class="published_2">
+                <img src="./src/images/Clock.svg" alt="" />
+                <span>4 мин</span>
+              </div>
+            </div>
+            <div class="section5_list_left__title">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Dignissimos, ullam.
+            </div>
+            <div class="section5_list_left__description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit,
+              autem. Nesciunt laborum explicabo incidunt, voluptatibus at
+              possimus magnam in rem vitae quo quaerat cum nihil quia eos
+              corrupti soluta accusantium?
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="section5_list_right">
+            <div class="section5_list_right_item">
+              <div class="section5_list_right_item__image">
+                <img class="base" src="./src/images/section3_img1.png" alt="" />
+                <img class="play" src="./src/images/playBtn.svg" alt="" />
+              </div>
+              <div class="section5_list_right_item__published">
+                <div class="section5_list_right_item__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section5_list_right_item__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <div>4 мин</div>
+                </div>
+              </div>
+              <div class="section5_list_right_item__title">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil,
+                officiis reiciendis. Labore, neque dolorum sed at omnis aliquam
+                sequi dolorem?
+              </div>
+            </div>
+            <div class="section5_list_right_item">
+              <div class="section5_list_right_item__image">
+                <img class="base" src="./src/images/section3_img1.png" alt="" />
+                <img class="play" src="./src/images/playBtn.svg" alt="" />
+              </div>
+              <div class="section5_list_right_item__published">
+                <div class="section5_list_right_item__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section5_list_right_item__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <div>4 мин</div>
+                </div>
+              </div>
+              <div class="section5_list_right_item__title">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil,
+                officiis reiciendis. Labore, neque dolorum sed at omnis aliquam
+                sequi dolorem?
+              </div>
+            </div>
+            <div class="section5_list_right_item">
+              <div class="section5_list_right_item__image">
+                <img class="base" src="./src/images/section3_img1.png" alt="" />
+                <img class="play" src="./src/images/playBtn.svg" alt="" />
+              </div>
+              <div class="section5_list_right_item__published">
+                <div class="section5_list_right_item__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section5_list_right_item__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <div>4 мин</div>
+                </div>
+              </div>
+              <div class="section5_list_right_item__title">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil,
+                officiis reiciendis. Labore, neque dolorum sed at omnis aliquam
+                sequi dolorem?
+              </div>
+            </div>
+            <div class="section5_list_right_item">
+              <div class="section5_list_right_item__image">
+                <img class="base" src="./src/images/section3_img1.png" alt="" />
+                <img class="play" src="./src/images/playBtn.svg" alt="" />
+              </div>
+              <div class="section5_list_right_item__published">
+                <div class="section5_list_right_item__published_1">
+                  Опубликовано:
+                  <span>Вчера</span>
+                </div>
+                <div class="section5_list_right_item__published_2">
+                  <img src="./src/images/Clock.svg" alt="" />
+                  <div>4 мин</div>
+                </div>
+              </div>
+              <div class="section5_list_right_item__title">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil,
+                officiis reiciendis. Labore, neque dolorum sed at omnis aliquam
+                sequi dolorem?
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section6">
+      <div class="container">
+        <div class="section6_body">
+          <div class="section6_body__title">Подпишитесь на нас в телеграме</div>
+          <div class="section6_body_buttons">
+            <a href="#">Подписаться</a>
+            <a href="#">Зарегистрироваться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer">
+        <div class="footer_item">
+          <div class="footer_item__big_title">.AINEWS.</div>
+          <div>Lorem ipsum dolor sit amet.</div>
+        </div>
+        <div class="footer_item">
+          <div>Адрес</div>
+          <div>Lorem, ipsum.</div>
+        </div>
+        <div class="footer_item">
+          <div>Свяжитесь с нами</div>
+          <div>Lorem, ipsum.</div>
+        </div>
+        <div class="footer_item">
+          <div>Подписывайтесь на нас</div>
+          <div class="footer_item__socials">
+            <img src="./src/images/Facebook.svg" alt="" />
+            <img src="./src/images/Instagram.svg" alt="" />
+            <img src="./src/images/LinkedIn.svg" alt="" />
+            <img src="./src/images/Twitter.svg" alt="" />
+            <img src="./src/images/YouTube.svg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="container all_rights">© 2025. All rights reserved.</div>
+    </footer>
+  </body>
+</html>

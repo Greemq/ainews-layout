@@ -1,0 +1,111 @@
+@use "_section1";
+@use "_section2";
+@use "_section3";
+@use "_section4";
+@use "_section5";
+@use "_section6";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply pt-6 bg-[#FDFCFE];
+}
+input {
+  @apply focus:outline-none focus:ring-0;
+}
+
+.header {
+  @apply flex flex-row-reverse md:flex-row items-center justify-between lg:pb-10 border-b border-base-100;
+
+  &_menu {
+    @apply w-10 h-10 text-center flex items-center justify-center;
+
+    img {
+      @apply cursor-pointer;
+    }
+  }
+  &_title {
+    @apply flex flex-col items-center;
+
+    &__1 {
+      @apply text-xl md:text-[64px] font-bold;
+      line-height: 100%;
+    }
+    &__2 {
+      @apply text-sm md:text-lg font-semibold;
+    }
+  }
+  &_button {
+    @apply hidden md:block py-[12px] px-6 bg-black text-white cursor-pointer;
+    border-radius: 64px;
+  }
+}
+
+.nav {
+  @apply hidden lg:flex justify-between items-center py-4 border-b border-base-100;
+  &_links {
+    @apply flex;
+    gap: 36px;
+
+    &__link {
+      @apply cursor-pointer;
+
+      &__active {
+        @apply font-semibold;
+      }
+    }
+  }
+  &_search {
+    @apply py-[12px] px-6 border border-base-60 flex items-center justify-center gap-2;
+    border-radius: 80px;
+    img {
+      @apply mt-auto;
+    }
+    input {
+      @apply h-6;
+    }
+  }
+}
+
+.section_title {
+  @apply flex justify-center items-center gap-8 py-6 lg:py-20;
+
+  .line {
+    @apply w-full flex-1 h-px border border-base-100;
+  }
+  &_title {
+    @apply text-[32px] lg:text-[56px] text-base-100 font-bold leading-[110%];
+  }
+}
+
+.footer {
+  @apply grid grid-cols-1 md:grid-cols-4 pb-6 pt-10;
+
+  &_item {
+    @apply flex flex-col gap-4 items-center md:items-start;
+
+    &__big_title {
+      font-size: 48px !important;
+      line-height: 100% !important;
+    }
+
+    > div:first-child {
+      @apply font-bold text-xl font-semibold;
+    }
+
+    > div:last-child {
+      @apply text-base-80 text-lg;
+    }
+
+    &__socials {
+      @apply flex gap-4;
+      img {
+        @apply cursor-pointer;
+      }
+    }
+  }
+}
+.all_rights {
+  @apply flex w-full justify-center items-center py-10 border-t border-base-40;
+}

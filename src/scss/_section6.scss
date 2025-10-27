@@ -1,0 +1,16 @@
+.section6 {
+  @apply bg-base-100 py-6;
+
+  &_body {
+    @apply flex flex-col gap-4 lg:flex-row items-center justify-between text-white leading-[114px];
+    &__title {
+      @apply text-xl lg:text-[28px] font-bold;
+    }
+    &_buttons {
+      @apply flex flex-col lg:flex-row gap-2 lg:gap-6 justify-center items-center;
+      a {
+        @apply text-xl underline first-letter:uppercase;
+      }
+    }
+  }
+}

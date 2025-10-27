@@ -1,0 +1,31 @@
+.section2 {
+  @apply flex flex-col lg:flex-row !px-0 lg:!px-2;
+
+  &_first {
+    @apply lg:w-[384px] flex flex-col gap-4 items-center justify-center px-2 py-6 lg:py-0 relative lg:rounded-tl-lg lg:rounded-bl-lg;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url("../src/images/section2_img1.png");
+
+    div {
+      @apply text-2xl lg:text-[32px] text-white leading-[120%] text-center font-bold;
+    }
+
+    button {
+      @apply text-sm lg:text-lg text-base-100 font-semibold leading-[145%] bg-white rounded-[30px] py-2 lg:py-3 px-4 lg:px-6;
+    }
+  }
+  &_second {
+    @apply flex-1 bg-base-100 lg:rounded-tr-lg lg:rounded-br-lg py-6 lg:py-[30px] px-4 lg:px-6 flex flex-wrap gap-x-5 gap-y-8;
+
+    &__item {
+      @apply border border-white rounded-[20px] py-2 px-3 lg:px-6 text-sm lg:text-base text-white flex items-center gap-1 cursor-pointer;
+
+      &__active {
+        @apply text-base-100 !bg-white;
+      }
+      img {
+        @apply w-5 h-5 hidden lg:block;
+      }
+    }
+  }
+}

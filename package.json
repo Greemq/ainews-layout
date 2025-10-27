@@ -1,0 +1,18 @@
+{
+  "name": "ainews-layout",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm-run-all --parallel watch:scss watch:tw",
+    "watch:scss": "sass --watch src/scss/style.scss src/style.css",
+    "watch:tw": "tailwindcss -i ./src/style.css -o ./dist/output.css --watch",
+    "build": "sass src/scss/style.scss src/style.css && npx tailwindcss -i ./src/style.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "npm-run-all": "^4.1.5",
+    "postcss": "^8.4.38",
+    "sass": "^1.81.0",
+    "tailwindcss": "^3.4.14"
+  }
+}
